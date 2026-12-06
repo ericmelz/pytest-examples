@@ -5,5 +5,9 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "cards[test]",
     "pytest>=9.2.0",
 ]
+
+[tool.uv.sources]
+cards = { path = "book/code/cards_proj", editable = true }
